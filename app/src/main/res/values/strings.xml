@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Конвертер единиц информации</string>
+    <string name="login">Введите логин</string>
+    <string name="password">Введите пароль</string>
+    <string name="start">Начать</string>
+    <string name="choice">Выбор единиц информации</string>
+    <string name="num">Введите число</string>
+    <string name="from">Из</string>
+    <string name="to">В</string>
+    <string name="result">Результат</string>
+    <string name="count">Вычислить</string>
+    <string name="inputted">Введенное число</string>
+    <string name="reg">Регистрация</string>
+</resources>
